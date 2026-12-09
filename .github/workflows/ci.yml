@@ -3,8 +3,10 @@ name: CI
 on:
   push:
     branches: [main]
+  # green is the pre-deployment branch: PRs into it get the same lint, tests and
+  # image build as PRs into main. Only a push to main publishes or deploys.
   pull_request:
-    branches: [main]
+    branches: [main, green]
 
 env:
   REGISTRY: ghcr.io

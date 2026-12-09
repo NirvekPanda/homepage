@@ -9,6 +9,7 @@ This website serves as a glimpse into who I am professionally. It highlights the
 ### Frontend
 - **Next.js**
 - **Tailwind CSS**
+- **react-markdown** - project descriptions, blog posts and the home page text are Markdown (bullets, sub-bullets, numbered lists, bold, italic, links); the format is described in [`src/app/utils/formatText.js`](src/app/utils/formatText.js)
 
 ### Backend
 - **Backgrounds powered by Go API**
