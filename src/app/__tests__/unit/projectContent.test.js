@@ -99,6 +99,17 @@ describe('project content', () => {
     }
   })
 
+  it('links ESP32 Battleship to the playable game, as a button and in the text', () => {
+    const battleship = NEW_PROJECTS.find((p) => p.name === 'ESP32 Battleship')
+    expect(battleship.link).toBe('https://battleship.nirvek.xyz')
+    expect(battleship.demo).toBe(true)
+    expect(battleship.category).toBe('game') // the modal's button reads "Try it out!"
+
+    const [paragraph] = parseContent(battleship.description)
+    const links = paragraph.props.children.filter((part) => part?.type === 'a')
+    expect(links.map((a) => a.props.href)).toEqual(['https://battleship.nirvek.xyz'])
+  })
+
   it('keys the portfolio update by the id BackgroundContext uses', () => {
     expect(Object.keys(PROJECT_UPDATES)).toContain(PORTFOLIO_PROJECT_ID)
   })
