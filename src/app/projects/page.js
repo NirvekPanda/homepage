@@ -5,6 +5,7 @@ import { firestore } from "../firebaseConfig";
 import { collection, getDocs } from "firebase/firestore";
 
 import ThreeDCarousel from "../components/ThreeDCarousel";
+import { mergeProjects } from "./projectContent";
 
 function ProjectCarousel() {
   const [projects, setProjects] = useState([]);
@@ -21,7 +22,9 @@ function ProjectCarousel() {
           ...doc.data(),
         }));
 
-        setProjects(projectsArray);
+        // Firestore holds most projects; projectContent.js adds the newest
+        // ones and updates to existing ones, reviewed through pull requests.
+        setProjects(mergeProjects(projectsArray));
       } catch (error) {
         console.error("Error fetching projects:", error);
       } finally {

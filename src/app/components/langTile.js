@@ -55,7 +55,26 @@ const languageMap = {
     "Miro": { "color": "bg-yellow-400", "title": "Online Collaboration Tool", "description": "a visual collaboration platform used for online meetings and brainstorming." },
     "Figma": { "color": "bg-yellow-300", "title": "Design Tool", "description": "a cloud-based design tool used for creating user interfaces and prototypes." },
     "CUDA": { "color": "bg-emerald-600", "title": "Parallel Computing Platform", "description": "a parallel computing platform for Nvidia GPUs." },
-    "cuDNN": { "color": "bg-emerald-600", "title": "Deep Neural Network Library", "description": "a GPU-accelerated library for deep neural networks." }
+    "cuDNN": { "color": "bg-emerald-600", "title": "Deep Neural Network Library", "description": "a GPU-accelerated library for deep neural networks." },
+
+    "TypeScript": { "color": "bg-blue-600", "title": "Typed JavaScript", "description": "a typed superset of JavaScript that compiles to plain JavaScript." },
+    "C++": { "color": "bg-indigo-600", "title": "Systems Programming Language", "description": "a compiled, statically typed language used for performance-critical and embedded software." },
+    "Vite": { "color": "bg-violet-500", "title": "Frontend Build Tool", "description": "a fast development server and bundler for modern web applications." },
+    "Vitest": { "color": "bg-lime-500", "title": "Testing Framework", "description": "a unit testing framework built on Vite." },
+    "Playwright": { "color": "bg-emerald-500", "title": "Browser Testing", "description": "a framework for end-to-end testing and automation across Chromium, Firefox and WebKit." },
+    "Redis": { "color": "bg-red-600", "title": "In-Memory Data Store", "description": "an in-memory key-value store used as a cache, queue and database." },
+    "Docker": { "color": "bg-sky-600", "title": "Containerization", "description": "a platform for packaging applications and their dependencies into portable containers." },
+    "Kubernetes": { "color": "bg-blue-700", "title": "Container Orchestration", "description": "a system for deploying, scaling and managing containerized applications across a cluster." },
+    "Argo CD": { "color": "bg-orange-600", "title": "GitOps Continuous Delivery", "description": "a Kubernetes controller that keeps a cluster in sync with the manifests in a Git repository." },
+    "Cloudflare Tunnel": { "color": "bg-orange-500", "title": "Secure Ingress", "description": "an outbound-only tunnel that publishes a service to the internet without opening inbound ports." },
+    "Prometheus": { "color": "bg-orange-700", "title": "Metrics & Monitoring", "description": "a time-series database and monitoring system that scrapes metrics from services." },
+    "Grafana": { "color": "bg-amber-500", "title": "Observability Dashboards", "description": "a platform for querying, visualizing and alerting on metrics and logs." },
+    "nginx": { "color": "bg-green-600", "title": "Web Server & Reverse Proxy", "description": "a high-performance web server used as a reverse proxy and load balancer." },
+    "Proxmox": { "color": "bg-orange-400", "title": "Virtualization Platform", "description": "an open-source platform for running virtual machines and Linux containers." },
+    "ESP32": { "color": "bg-red-700", "title": "Microcontroller", "description": "a low-power microcontroller family with built-in WiFi and Bluetooth." },
+    "PlatformIO": { "color": "bg-amber-600", "title": "Embedded Build System", "description": "a toolchain and build system for embedded firmware development." },
+    "ESP-NOW": { "color": "bg-red-500", "title": "Wireless Protocol", "description": "a connectionless protocol for direct, low-latency messaging between ESP32 boards without a router." },
+    "WebAssembly": { "color": "bg-violet-700", "title": "Portable Binary Format", "description": "a binary instruction format that runs compiled languages like C++ in the browser." }
 };
 
 export default function LanguageTile({ language }) {
