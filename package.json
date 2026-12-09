@@ -30,6 +30,8 @@
     "next": "15.1.11",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
+    "react-markdown": "^10.1.0",
+    "remark-breaks": "^4.0.0",
     "tailwind": "^4.0.0",
     "vercel": "^41.3.0"
   },

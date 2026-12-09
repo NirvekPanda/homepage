@@ -134,7 +134,7 @@ export default function CardModal({ isOpen, onClose, projectId, name, descriptio
           <h2 className="text-3xl font-bold mb-1 text-center text-black dark:text-white transition-colors duration-200">{name}</h2>
           <p className="text-center text-gray-700 dark:text-gray-300 mb-4 transition-colors duration-200">{date}</p>
           <div className="bg-white/90 dark:bg-gray-800/90 backdrop-blur-sm p-5 rounded-lg shadow-lg text-black dark:text-white text-lg leading-relaxed border border-white/30 dark:border-gray-700/30 transition-all duration-200">
-            <ul>{parseContent(description)}</ul>
+            <div>{parseContent(description)}</div>
           </div>
           <div className="flex flex-wrap justify-center gap-2 mt-4">
             {languages?.map((lang, index) => (
